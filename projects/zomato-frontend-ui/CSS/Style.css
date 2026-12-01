@@ -1,0 +1,39 @@
+.meal-type{
+    display: flex;
+    margin : 2px;
+    display: flex;
+    flex-wrap: wrap;
+    width: 333px
+}
+
+.logWrapper{
+    text-align: center;
+}
+.banner{ 
+    width: 90%;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+
+.external{
+    width: 1200px;
+    height: 600px;
+    background-color: yellow;
+    border-radius: red solid 2px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border-radius: 25px;
+    border: green 3px solid;
+    color: blue;
+    background-image: url(/IMAGE/banner.png);
+
+}
+.internalWrapper{
+    background-image: url(/IMAGE/banner.png);
+    width: 100%;
+    height: 600px;
+}
+.dropdown{
+    position: relative;
+    height: 1;
+}   
