@@ -1,22 +1,16 @@
 # Yoseph Mekdim (`@Yosephalpha`)
 
-**Full-Stack Web Developer (MERN & MEAN)** · **Alpha Intelligence**
+**Full-Stack Software Engineer & Builder** · **Alpha Intelligence**
 
-Welcome to my GitHub profile and consolidated engineering portfolio. This repository serves both as my GitHub profile overview and as a structured monorepo organizing my full-stack, backend, modern JavaScript, and frontend UI projects in one clean, documented workspace.
+Welcome to my GitHub profile and engineering portfolio. I architect and ship full-stack web and mobile platforms across hospitality, restaurant point-of-sale (POS), e-commerce marketplaces, mobility, education, and travel—using **TypeScript, React, React Native (Expo), Node.js, Express, tRPC, GraphQL, Drizzle ORM, MySQL, and MongoDB (MERN/MEAN)**.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=flat-square&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-18%2F19-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-Express%20%2F%20tRPC-339933?style=flat-square&logo=node.js&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-Apollo-E10098?style=flat-square&logo=graphql&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-5-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-CSS3-E34F26?style=flat-square&logo=html5&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-Drizzle%20ORM-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
-
----
-
-## About Me
-
-I design and build full-stack web applications across the **MERN** (MongoDB, Express, React, Node.js) and **MEAN** (MongoDB, Express, Angular, Node.js) ecosystems. My focus is on clean API design, component-driven frontends, GraphQL data fetching, and maintainable backend tooling.
 
 ---
 
@@ -24,21 +18,44 @@ I design and build full-stack web applications across the **MERN** (MongoDB, Exp
 
 | Layer | Technologies |
 |---|---|
-| **Frontend** | React 18, Apollo Client, Angular, HTML5, CSS3, Bootstrap 5, Responsive UI |
-| **Backend & APIs** | Node.js, Express.js, GraphQL (`express-graphql`), REST APIs, CORS |
-| **JavaScript & Tooling** | ES5 / ES6+, Async/Await, Fetch API, ES Modules, Yargs CLI, npm, Nodemon |
-| **Data & DevOps** | MongoDB, JSON Data Modeling, Git, GitHub |
+| **Frontend & Mobile** | TypeScript, React, React Native (Expo), Vite, Tailwind CSS, Radix UI, Bootstrap 5, HTML5/CSS3 |
+| **Backend & APIs** | Node.js, Express.js, tRPC, GraphQL (`express-graphql`, Apollo Client), REST APIs, Zod |
+| **Data & Payments** | MySQL / TiDB, Drizzle ORM, MongoDB, Stripe Checkout / Connect / Terminal, Toast & POS Integrations |
+| **Testing & DevOps** | Vitest, Testing Library, Docker, pnpm, Git, GitHub |
 
 ---
 
-## Featured Projects
+## Flagship Full-Stack Platforms (Private Repositories)
+
+These commercial and community platforms are maintained as separate private repositories under `@Yosephalpha`:
+
+| Platform | Category | Stack & Highlights | Repository |
+|---|---|---|---|
+| **E-POS AI** | Restaurant POS & Fintech | TypeScript, React, Express/tRPC, Drizzle/MySQL, Stripe Connect/Terminal, Toast catalog import, local print connectors (2,540+ unit tests) | `Yosephalpha/epos-ai` *(Private)* |
+| **EthioFoodTable** | Dining & Reservations | Multi-restaurant reservation platform with web portal + React Native (Expo) diner apps, tRPC, Drizzle/MySQL | `Yosephalpha/ethiofoodtable` *(Private)* |
+| **Ethiopian Eritrean Market** | Multi-Vendor Marketplace | Cultural grocery marketplace, storefront management, Stripe Connect payouts, dispatch workflows (1,260+ unit tests) | `Yosephalpha/ethiopian-eritrean-market` *(Private)* |
+| **Ethio Kitchen & Coffee** | Hospitality & Ordering | Restaurant web platform with menu management, customer reviews, Stripe checkout, and POS integrations | `Yosephalpha/ethio-kitchen-website` *(Private)* |
+| **School Management Platform** | EdTech & Operations | Student operations, attendance, fee collection, payroll workflows, and parent messaging bridges | `Yosephalpha/school-management` *(Private)* |
+| **ATM Limo Ride** | Mobility & Bookings | Luxury chauffeur and airport transfer booking platform with Stripe Checkout, Twilio SMS, and Resend email | `Yosephalpha/atm-limo-ride` *(Private)* |
+| **Explore Ethiopia** | Travel & Tourism | Destination discovery, curated itineraries, interactive maps, and travel guides (170+ unit tests) | `Yosephalpha/explore-ethiopia` *(Private)* |
+| **Palisades Wine & Spirits** | Retail E-Commerce | Beverage retail storefront, inventory catalog, barcode/product lookup, and compliance-aware flows (125+ unit tests) | `Yosephalpha/palisades-wine-spirits` *(Private)* |
+| **E-Hotelbooking** | Hospitality & Stays | Hotel discovery, room inventory management, bookings, and Stripe payment/refund workflows | `Yosephalpha/e-hotelbooking` *(Private)* |
+| **E-Ride** | Urban Mobility | Ride-hailing, dispatch management, and trip lifecycle web platform | `Yosephalpha/e-ride` *(Private)* |
+| **Occasion Event Planner** | Event Tech | Interactive event planning, budgeting, guest coordination, and schedule management | `Yosephalpha/occasion-event-planner` *(Private)* |
+| **Brothers World Taekwondo** | Academy & Community | Martial arts academy showcase, programs, media gallery, and student inquiry portal | `Yosephalpha/brothers-world-taekwondo` *(Private)* |
+
+---
+
+## Open-Source Portfolio Projects (In This Repository)
+
+The public code projects below are organized directly inside this repository under `projects/`:
 
 | Project | Stack | Description | Docs |
 |---|---|---|---|
 | **Full-Stack GraphQL E-Commerce** | React 18, Apollo Client, Bootstrap 5, Express, GraphQL | End-to-end product catalog pairing an Express + GraphQL API (`localhost:3001/graphql` with GraphiQL) and a React/Apollo Client storefront UI. | [View Project](./projects/fullstack-graphql-ecommerce/README.md) |
-| **Node.js Backend Toolkit** | Node.js, Yargs, Chalk, Core Built-in Modules | Collection of Node.js CLI utilities and core runtime demonstrations covering file-system tracking, command-line parsing, HTTP servers, buffers, OS/path/URL utilities, and npm packages. | [View Project](./projects/nodejs-backend-toolkit/README.md) |
-| **Modern JavaScript (ES5 & ES6+)** | JavaScript (ES Modules), Fetch API, Async/Await | Hands-on implementations comparing ES5 and ES6+ syntax, block scoping, arrow functions, destructuring, spread operators, template literals, `Set`, modular exports, and asynchronous REST calls. | [View Project](./projects/modern-javascript-es6/README.md) |
-| **Zomato Restaurant Discovery UI** | HTML5, CSS3, Bootstrap, Responsive Grid | Multi-view restaurant discovery homepage featuring city selection, meal-category quick-search cards (Breakfast, Lunch, Dinner, Drinks, Snacks, Nightlife), and semantic CSS/HTML exercises. | [View Project](./projects/zomato-frontend-ui/README.md) |
+| **Node.js Backend Toolkit** | Node.js, Yargs, Chalk, Core Built-in Modules | Node.js CLI utilities and core runtime demonstrations covering file-system tracking, command-line parsing, HTTP servers, buffers, OS/path/URL utilities, and npm packages. | [View Project](./projects/nodejs-backend-toolkit/README.md) |
+| **Modern JavaScript (ES5 & ES6+)** | JavaScript (ES Modules), Fetch API, Async/Await | Implementations comparing ES5 and ES6+ syntax, block scoping, arrow functions, destructuring, spread operators, template literals, `Set`, modular exports, and asynchronous REST calls. | [View Project](./projects/modern-javascript-es6/README.md) |
+| **Zomato Restaurant Discovery UI** | HTML5, CSS3, Bootstrap, Responsive Grid | Multi-view restaurant discovery homepage featuring city selection, meal-category quick-search cards, and semantic CSS/HTML layouts. | [View Project](./projects/zomato-frontend-ui/README.md) |
 
 ---
 
@@ -53,12 +70,7 @@ Yosephalpha/
 │   └── PULL_REQUEST_TEMPLATE.md
 ├── projects/
 │   ├── fullstack-graphql-ecommerce/   # Express + GraphQL API & React + Apollo Client
-│   │   ├── server/
-│   │   └── client/
 │   ├── nodejs-backend-toolkit/        # Node.js CLI apps & core module utilities
-│   │   ├── file-system-cli/
-│   │   ├── core-modules/
-│   │   └── cli-utilities/
 │   ├── modern-javascript-es6/         # ES5/ES6+, modules, async/await & Fetch demos
 │   └── zomato-frontend-ui/            # Restaurant discovery homepage & HTML/CSS layouts
 ├── .editorconfig
@@ -72,32 +84,26 @@ Yosephalpha/
 
 ## Quick Start
 
-Clone the portfolio repository locally:
-
 ```bash
 git clone https://github.com/Yosephalpha/Yosephalpha.git
 cd Yosephalpha
 ```
 
-Each project under `projects/` is self-contained with its own `README.md` and setup instructions. For example, to launch the full-stack GraphQL E-Commerce application:
+To run the open-source Full-Stack GraphQL E-Commerce demo locally:
 
 ```bash
-# Terminal 1 — Start the GraphQL API server (http://localhost:3001/graphql)
-cd projects/fullstack-graphql-ecommerce/server
-npm install
-npm start
+# Terminal 1 — GraphQL API server (http://localhost:3001/graphql)
+cd projects/fullstack-graphql-ecommerce/server && npm install && npm start
 
-# Terminal 2 — Start the React + Apollo client (http://localhost:3000)
-cd projects/fullstack-graphql-ecommerce/client
-npm install
-npm start
+# Terminal 2 — React + Apollo Client (http://localhost:3000)
+cd projects/fullstack-graphql-ecommerce/client && npm install && npm start
 ```
 
 ---
 
 ## Contributing & License
 
-Contributions, suggestions, and issue reports are welcome—see [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines. This repository is licensed under the [MIT License](./LICENSE).
+See [CONTRIBUTING.md](./CONTRIBUTING.md) for branch and PR conventions. Public code in this repository is licensed under the [MIT License](./LICENSE).
 
 ## Connect
 
